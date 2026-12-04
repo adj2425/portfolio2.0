@@ -21,12 +21,12 @@ Full Stack Developer and independent product builder with hands-on experience bu
 | **Frontend** | React.js, HTML, CSS, Tailwind CSS, Responsive Web Development |
 | **Backend & APIs** | Node.js, REST APIs, Authentication, Backend Services, Socket.IO |
 | **Databases** | PostgreSQL, Supabase, MySQL, MongoDB, Firebase |
-| **AI & LLM** | AI/LLM Integration, ChatGPT API, Gemini, Prompt Engineering, GitHub Copilot, Claude, Artificial Intelligence, Machine Learning, Deep Learning, TensorFlow, Agentic AI, Generative AI, FastAPI, LangChain |
+| **AI & LLM** | AI/LLM Integration, ChatGPT API, Gemini, Prompt Engineering, GitHub Copilot, Claude, Artificial Intelligence, Machine Learning, Deep Learning, Agentic AI, Generative AI, FastAPI |
 | **Data Science** | Pandas, NumPy, Matplotlib |
 | **Cloud & DevOps** | AWS, Docker, CI/CD, Vercel, Environment Configuration, System Design |
 | **Tools** | Git, GitHub, Visual Studio Code |
 
-Currently learning: **Rust**, **LangChain**
+Currently learning: **Rust**
 
 ---
 
@@ -80,13 +80,13 @@ AI-Powered Job Application & Career Assistant · [Live](https://rolecraft.in)
 - Completed AWS & DevOps Training.
 - Completed Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), Generative AI, Agentic AI, and Large Language Model (LLM) learning and practice.
 - Completed software engineering practices covering full stack development, cloud-enabled systems, and AI-integrated applications.
-- Currently learning Rust and LangChain.
+- Currently learning Rust.
 
 ---
 
 ## Education
 
-**Bachelor of Computer Science and Engineering**  
+**Bachelor of Technology Computer Science and Engineering**  
 Ponnaiyah Ramajayam Institute of Science & Technology, Thanjavur  
 September 2026 · CGPA 7.0
 
