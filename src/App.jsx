@@ -223,6 +223,8 @@ const SKILL_GROUPS = [
       "Machine Learning",
       "Deep Learning",
       "TensorFlow",
+      "PyTorch",
+      "Hugging Face",
       "Agentic AI",
       "Generative AI",
       "FastAPI",
@@ -245,7 +247,7 @@ const SKILL_GROUPS = [
 
 const MARQUEE = [
   "Python", "·", "React.js", "·", "Node.js", "·", "AWS", "·", "Docker", "·",
-  "Supabase", "·", "FastAPI", "·", "TensorFlow", "·", "LangChain", "·", "Rust", "·",
+  "Supabase", "·", "FastAPI", "·", "TensorFlow", "·", "PyTorch", "·", "Hugging Face", "·", "LangChain", "·", "Rust", "·",
   "Billzzyy", "·", "RoleCraft", "·", "KreupAI", "·",
 ];
 

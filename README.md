@@ -21,7 +21,7 @@ Full Stack Developer and independent product builder with hands-on experience bu
 | **Frontend** | React.js, HTML, CSS, Tailwind CSS, Responsive Web Development |
 | **Backend & APIs** | Node.js, REST APIs, Authentication, Backend Services, Socket.IO |
 | **Databases** | PostgreSQL, Supabase, MySQL, MongoDB, Firebase |
-| **AI & LLM** | AI/LLM Integration, ChatGPT API, Gemini, Prompt Engineering, GitHub Copilot, Claude, Artificial Intelligence, Machine Learning, Deep Learning, Agentic AI, Generative AI, FastAPI |
+| **AI & LLM** | AI/LLM Integration, ChatGPT API, Gemini, Prompt Engineering, GitHub Copilot, Claude, Artificial Intelligence, Machine Learning, Deep Learning, TensorFlow, PyTorch, Hugging Face, Agentic AI, Generative AI, FastAPI |
 | **Data Science** | Pandas, NumPy, Matplotlib |
 | **Cloud & DevOps** | AWS, Docker, CI/CD, Vercel, Environment Configuration, System Design |
 | **Tools** | Git, GitHub, Visual Studio Code |
