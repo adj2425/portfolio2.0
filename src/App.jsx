@@ -261,7 +261,7 @@ const NAV = [
 ];
 
 const TYPE_TITLES = [
-  "Full Stack Developer",
+  "Full Stack and AI Engineer",
   "AI Integration Specialist",
   "Founder · Billzzyy",
   "Founder · RoleCraft",
@@ -650,7 +650,7 @@ export default function Portfolio() {
       <section id="home" className="hero">
         <div className="hero-grid">
           <div className="fade-up">
-            <div className="hero-kicker">Full Stack Developer · Chennai</div>
+            <div className="hero-kicker">Full Stack and AI Engineer · Chennai</div>
             <h1 className="hero-name">
               Abi David <em>James</em>
             </h1>
@@ -710,7 +710,7 @@ export default function Portfolio() {
           <Reveal delay={0.05}>
             <div className="about-copy">
               <p>
-                Full Stack Developer and independent product builder with hands-on experience
+                Full Stack and AI Engineer, and independent product builder with hands-on experience
                 shipping production web apps and <strong>AI-powered SaaS</strong>.
               </p>
               <p>

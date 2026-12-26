@@ -1,6 +1,6 @@
 # Abi David James
 
-**Full Stack Developer | React.js | JavaScript | Python | AI Integration**  
+**Full Stack and AI Engineer | React.js | JavaScript | Python | AI Integration**  
 Chennai, Tamil Nadu, India
 
 [Portfolio](https://abidavidjames.online) · [LinkedIn](https://www.linkedin.com/in/abi-david-james-8b154a373) · [GitHub](https://github.com/adj2425) · [Email](mailto:abidavidjames739@gmail.com) · +91 90036 98158
@@ -9,7 +9,7 @@ Chennai, Tamil Nadu, India
 
 ## Professional Summary
 
-Full Stack Developer and independent product builder with hands-on experience building, deploying, and maintaining production web applications and AI-powered SaaS products. Strong experience with React.js, JavaScript, Python, Node.js, Supabase, PostgreSQL, REST APIs, authentication, payment integration, AI/LLM features, responsive UI development, and cloud deployment. Built and maintained Billzzyy and RoleCraft from product development through production deployment, with a focus on secure, maintainable, user-focused software.
+Full Stack and AI Engineer, and independent product builder with hands-on experience building, deploying, and maintaining production web applications and AI-powered SaaS products. Strong experience with React.js, JavaScript, Python, Node.js, Supabase, PostgreSQL, REST APIs, authentication, payment integration, AI/LLM features, responsive UI development, and cloud deployment. Built and maintained Billzzyy and RoleCraft from product development through production deployment, with a focus on secure, maintainable, user-focused software.
 
 ---
 
